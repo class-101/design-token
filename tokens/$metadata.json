@@ -1,0 +1,11 @@
+{
+  "tokenSetOrder": [
+    "global",
+    "Primitive Token/Light",
+    "Primitive Token/Dark",
+    "Semantic Token/Light",
+    "Semantic Token/Dark",
+    "Mode/Mobile",
+    "Mode/Desktop"
+  ]
+}
